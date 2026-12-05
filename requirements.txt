@@ -1,0 +1,8 @@
+# Rabioon requirements. Everything below is pure-Python (no compiler needed).
+pypdf>=4.0          # read text PDFs and extract scanned-page images (PDF import)
+Pillow>=10.0        # optional but recommended: cleans images before OCR (grayscale / contrast / upscale)
+tzdata>=2024.1      # time zones on systems without an OS tz database (e.g. Windows)
+
+# Optional, NOT pip packages:
+#  - Tesseract OCR program + Arabic language data (apt install tesseract-ocr tesseract-ocr-ara) for local OCR, or
+#  - AI_PROVIDER / AI_API_KEY / AI_MODEL environment variables to use a vision model for OCR, descriptions and smarter understanding.
